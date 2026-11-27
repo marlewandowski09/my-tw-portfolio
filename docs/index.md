@@ -9,7 +9,7 @@ hero:
 ---
 
 ## About
-Hi, I'm **Mariusz Lewandowski**. I’m a technical writer specializing in **content architecture** and **hardware documentation**. I also bring hands-on experience in **docs-as-code** workflows, **Markdown**, **static site generators**, and **instructional content development**.
+Hi, I'm **Mariusz Lewandowski**. I’m a Technical Writer with 4+ years of experience developing and maintaining **structured documentation** for complex hardware and software. I specialize in **DITA XML**, **CCMS** workflows, **technical illustration**, and **content architecture**. I also bring hands-on experience in **docs-as-code** approach, **Markdown**, and **static site generators**.
 
 Since my professional work isn’t available publicly, I created this portfolio to showcase my skills and writing samples.
 
@@ -38,19 +38,8 @@ I built a full documentation site for a fictional SaaS tool that fetches and vis
 
 [View Project](https://marlewandowski09.github.io/example-docs/)
 
-### Before You Climb – Microlearning 03: RF Exposure Safety
 
-I designed and developed a microlearning module focused on Radio Frequency (RF) exposure safety for field technicians installing radio equipment on masts and rooftops. I used **Articulate Storyline** to create the module and hosted it on **GitHub Pages**.
-
-[View Project](https://marlewandowski09.github.io/rf-exposure-articulate-training/)
-
-### UX Writing
-#### Daily UX Writing Challenge
-I completed UX writing exercises using prompts from [Daily UX Writing](https://dailyuxwriting.com/), focusing on clear, concise, and user-friendly microcopy. I also created AI-assisted UI mockups to showcase how the copy works in a realistic product interface.
-
-[View Project](https://juicy-tank-cfa.notion.site/Daily-UX-Writing-Challenge-409e88f7eaa58045beeadcf008614953?source=copy_link)
-
-#### AirSync: Smart Home WiFi (Onboarding Experience)
+### AirSync: Smart Home WiFi (Onboarding Experience)
 I designed a first-time user onboarding experience for a fictional smart home management app. The project focuses on helping users connect their router through a clear, guided setup process. The UI mockups were created using Figma AI.
 
 [View Project](https://www.dropbox.com/scl/fi/gpc1o7xcsaqw2ci7ukyn4/AirSync_Onboarding.pdf?rlkey=5fas38566p11a0gxxnryjqicl&st=z6paqv5y&raw=1)
